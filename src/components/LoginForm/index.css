@@ -1,0 +1,108 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.login-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 450px;
+}
+
+.login-website-logo {
+    width: 180px;
+    margin-bottom: 24px;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.login-heading {
+    font-family: 'Bree Serif', serif;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    color: #1e293b;
+    text-align: center;
+}
+
+.tagline {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    margin-bottom: 1.5em;
+    color: #64748b;
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1em;
+}
+
+.input-label {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9em;
+    font-weight: 500;
+    margin-bottom: 0.5em;
+    color: #475569;
+}
+
+.username-input-field {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    margin-bottom: 1em;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    outline: none;
+}
+
+.username-input-field:focus {
+    border-color: #f97316;
+}
+
+.password-input-field {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    margin-bottom: 1em;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    outline: none;
+}
+
+.password-input-field:focus {
+    border-color: #f97316;
+}
+
+.login-button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 1em;
+    padding: 12px;
+    border-radius: 5px;
+    background-color: orange;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: #e07b00;
+}
+
+.error-message {
+    font-size: 15px;
+    color: red;
+}

@@ -1,0 +1,67 @@
+.referral-item-container-background{
+    min-height: 100vh;
+    padding:5em;
+}
+.back-button{
+    text-decoration: none;
+}
+.referral-person-card{
+    background-color: #ffffff;
+    padding:10px;
+    width: 30em;
+    border-radius: 20px;
+    margin-bottom: 3em;
+    border: 1px solid grey;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+}
+
+.card-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.role{
+    background-color:lightcoral;
+    padding:10px;   
+    color:maroon;
+    border-radius: 30px;    
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.referral-item-title{
+    text-align: left;
+    color: black;
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 2em;
+}
+
+.referral-item-subtitle{
+    text-align: left;
+    color: black;
+    font-family: "Roboto";
+    font-size: 1.5em;
+}
+
+.full-details{
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.profit{
+    color:green;
+}
+
+.loader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-family: "Roboto";
+}

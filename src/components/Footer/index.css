@@ -1,0 +1,32 @@
+.footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #020617;
+    height: 70px;
+    font-family: 'Times New Roman', Times, serif;
+    bottom:0;
+    width:100%;
+}
+
+.footer .logo-image {
+    height: 40px;
+    justify-self: flex-start;
+}
+
+.nav-bars{
+    display: flex;
+    justify-content: space-around;
+    color:grey;
+}
+
+.nav-bars p{
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+.copyrights{
+    font-weight: 500;
+    font-size: 20px;
+    color:grey;
+}

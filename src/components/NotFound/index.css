@@ -1,0 +1,38 @@
+.not-found-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.not-found-container h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    color: #1e293b;
+    text-align: center;
+}
+
+.not-found-container p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    margin-bottom: 1.5em;
+    color: #64748b;
+    text-align: center;
+}
+
+.not-found-container a {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 1em;
+    padding: 12px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+

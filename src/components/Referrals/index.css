@@ -1,0 +1,25 @@
+.link{
+    text-decoration: none;
+}
+
+.data{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: left;
+    font-family: "Roboto";
+    color:#000000;
+    padding:10px;
+    border:1px solid lightgrey;
+    cursor: pointer;
+}
+
+.data td{
+    width: 7em;
+    margin-left: 3em;
+
+}
+
+.profit{
+    font-weight: bold;
+}
