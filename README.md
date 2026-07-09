@@ -1,3 +1,96 @@
+
+# Referral Website Front-End
+
+## 📖 Overview
+
+This project is a React-based front-end application designed for managing and tracking referrals. It includes a structured component architecture for user authentication, routing, and dashboard visualization.
+
+## ✨ Key Features
+
+Based on the project's component structure, the application includes:
+
+* **User Authentication:** A `LoginForm` component for user access.
+
+
+* **Secure Routing:** A `ProtectedRoute` component to restrict access to authenticated users.
+
+
+* **Dashboard Overview:** An `OverviewCard` component and `Home` view for high-level metrics.
+
+
+* **Referral Management:** Dedicated `Referrals` and `ReferralItem` components to display and manage individual referral data.
+
+
+* **Consistent UI:** Standard `Header` and `Footer` components for site-wide navigation, along with a `NotFound` page for invalid routes.
+
+
+
+## 📂 Project Structure
+
+The core application code is located in the `src/` directory, organized modularly:
+
+* `public/` - Contains static assets like `index.html`, `favicon.ico`, and logos.
+
+
+* `src/` - Contains the main React application entry points (`App.js`, `index.js`) and styling.
+
+
+* `src/components/` - Contains all reusable UI components:
+
+
+* `/Footer`
+
+* `/Header`
+
+* `/Home`
+
+* `/LoginForm`
+
+* `/NotFound`
+
+* `/OverviewCard`
+
+* `/ProtectedRoute`
+
+* `/ReferralItem`
+
+* `/Referrals`
+
+
+
+
+## 🚀 Getting Started
+
+This project was bootstrapped with Create React App. To run this project locally, ensure you have Node.js and npm installed on your machine.
+
+### 1. Install Dependencies
+
+In the project directory, run:
+
+```bash
+npm install
+
+```
+
+(Note: This uses the existing `package.json` and `package-lock.json` configurations.)
+
+### 2. Run the Application
+
+```bash
+npm start
+
+```
+
+Runs the app in the development mode. Open [http://localhost:3000](http://localhost:3000) to view it in your browser. The page will reload when you make changes.
+
+### 3. Build for Production
+
+```bash
+npm run build
+
+```
+
+Builds the app for production to the `build` folder. It correctly bundles React in production mode and optimizes the build for the best performance.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
